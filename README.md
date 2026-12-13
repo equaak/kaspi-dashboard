@@ -1,3 +1,13 @@
+# Kaspi Dashboard (EN)
+
+Analytics dashboard for a Kaspi.kz marketplace store, built for a real seller client. It pulls orders live from the Kaspi Shop API v2 with no database, caches responses for 5 minutes, and shows KPIs, daily trends, cancellations and returns, delivery by city, and repeat customers for periods from 1 to 90 days.
+
+Stack: Next.js 16 (App Router, Server Components), React 19, TypeScript, Tailwind 4, Recharts. Deployed on Vercel. Access is protected with Basic Auth in middleware.
+
+The original Russian documentation follows below.
+
+---
+
 # Kaspi Dashboard
 
 Аналитический дашборд для магазина на **Kaspi Marketplace**. Тянет данные напрямую через Kaspi Shop API v2, без БД. Готов к деплою на Vercel за 10 минут.
